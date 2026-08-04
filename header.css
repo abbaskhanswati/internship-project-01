@@ -1,0 +1,247 @@
+.scrool-perent{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    position: relative;
+    top:130px;
+}
+
+.hero-section{
+width: 90%;    
+margin: 0 auto;    
+display: flex;
+align-items: center;
+justify-content: center;
+padding-top: 60px;
+margin-bottom: 120px;
+}
+
+
+.hero-text-area{
+display: flex;
+flex-direction: column;
+gap: 20px;
+width:500px;
+animation-name: move;
+animation-duration: 2s;
+}
+
+@keyframes move {
+    from{transform: translateY(25px);}
+    
+}
+
+
+.hero-text-area-label{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 4px;
+width:19rem;
+height: 1.5rem;
+background-color: rgb(253, 232, 221);
+border-radius:18px;
+
+}
+
+.hero-text-area-label>label{
+ font-size: small;
+
+}
+
+.hero-text-area-label-dot{
+width: 10px;
+height: 10.2px;
+border-radius: 12px;
+background-color: orangered;
+animation-name: dotmoving;
+animation-duration:1s;
+animation-iteration-count: infinite;
+animation-fill-mode: forwards;
+}
+
+@keyframes dotmoving {
+    from{
+        transform: scale(0.5);
+        opacity: 0.9;      
+    }
+
+}
+
+.head-one-area>h1{
+
+    font-size: 53px;
+  font-weight: bolder;
+
+}
+
+.head-one-area h1 >span{
+ 
+    font-size: 53px;
+  color: orangered;
+  font-weight: bolder;
+}
+
+
+
+.hero-text-area-peragraph p{
+
+    color: rgb(75, 72, 72);
+   font-size: larger;
+
+}
+
+.hero-text-area-buttons{
+    position: relative;
+    left:-10px;
+    width: 100%;
+    display: flex;
+    gap: 4%;
+
+}
+
+.explore-courses{
+    
+width: 50%;
+height: 4rem;
+background-color: orangered;
+border: none;
+border-radius: 15px;
+font-size: larger;
+color: #fff;
+}
+
+
+.book-cunsultation{
+border:1px solid rgb(201, 197, 197);    
+border-radius:15px;
+width: 40%;
+height: 4rem;
+background-color:transparent;
+font-size: larger;
+}
+
+
+.four-pictures-perrent{
+width: 500px;    
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+
+.four-pics img{
+position: relative;    
+width: 45px;
+aspect-ratio: 1/1;
+border-radius:50% ;
+border: 2px solid #fff;
+}
+
+.zee-index-pic-one{
+position: absolute;
+left: -15px;
+}
+
+.zee-index-pic-two{
+position: absolute;
+left: -30px;
+}
+.zee-index-pic-three{
+position: absolute;
+left: -45px;
+}
+
+.text-grey{
+color: grey;
+}
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+
+.hero-section-picture-area{
+    margin-top: 100px;
+    border-radius: 48px;
+    width:700px;
+    background-image: url(./img/laptop-with-program-code-isometric-icon-software-development-programming-applications-dark-neon_39422-971.avif);
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    animation-name: moveagain;
+    animation-duration: 2s;
+    position: relative;
+    left: 0%;
+}
+
+
+
+@keyframes moveagain{
+    from{
+        transform: scale(0.5);
+    }
+}
+
+.job-readings-perent{
+ position: absolute;
+ top: 170px;
+ left: -20px;   
+ width: 15rem;
+ height: 7rem;
+ background-color:#fff;
+ border-radius: 30px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 10px;
+}
+
+.job-readings-perent-child-one{
+ display: flex;
+align-items: center;
+justify-content: center;
+gap: 12px;
+
+}
+
+
+.Placement-Support{
+color: gray;
+
+}
+
+.job-readings-perent-child-one-img >img{
+height: 44px;
+width: 44.5px;
+border-radius: 12px;
+}
+
+
+
+
+.job-readings-perent-child-two{
+width: 80%;    
+display: grid;
+grid-template-columns:120px 1fr;
+grid-template-rows: auto;
+}
+
+
+.job-readings-perent-child-two-green-line{
+    background-color: green;
+    border-radius: 15px;
+    display: grid;
+    height:5px;
+
+}
+
+
+.job-readings-perent-child-two-transperent-line{
+    display: grid;
+   height:5px;
+}
+
+

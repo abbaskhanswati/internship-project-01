@@ -1,0 +1,66 @@
+
+.four-cards{
+    justify-self: center;
+    display: flex;
+width:100%;
+}
+
+.four-cards-child{
+    width: 100%;
+    padding-block:100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding-inline:20px;
+}
+
+.same-four-cards{   
+transition: all 0.2s ease-in;
+border-radius:30px;
+background-color: #e7e5e5;    
+width:12rem;
+height: 18rem;
+overflow-y: hidden;
+display: flex;
+flex-direction: column;
+gap: 8px;
+justify-content: center;
+align-content: center;
+padding-inline:38px;
+}
+
+.four-cards-strong-label-perent{
+width: 60%;
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+
+.strongs{
+font-weight: bolder;
+font-size: 15px;
+font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.same-four-cards-icons{
+display: flex;
+align-items: center;
+border-radius:10px;
+justify-content: center;
+/* gap: 20px; */
+width: 53px;
+aspect-ratio: 1/1;
+background-color: rgb(238, 230, 230);
+color: red;
+}
+
+.same-four-cards-label{
+font-size:13px;
+color: gray;
+}
+
+
+

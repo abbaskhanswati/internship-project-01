@@ -1,0 +1,877 @@
+/* =========================================
+   RESPONSIVE FOUNDATION
+========================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+main {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+#container {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input {
+    max-width: 100%;
+}
+
+button {
+    cursor: pointer;
+}
+
+.scrool-perent {
+    position: relative;
+    top: 0;
+    width: 100%;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.nav-perent {
+    width: 100%;
+}
+
+nav {
+    position: relative;
+    width: 100%;
+    max-width: 1440px;
+    padding: 20px clamp(20px, 5vw, 80px);
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.nav-second-child-ankors {
+    display: flex;
+    align-items: center;
+    gap: clamp(15px, 2vw, 35px);
+}
+
+.nav-third-child {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero-section {
+    width: min(90%, 1250px);
+    margin: 0 auto;
+    padding: 100px 0 100px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: clamp(40px, 6vw, 100px);
+}
+
+.hero-text-area {
+    width: 100%;
+    max-width: 560px;
+}
+
+.head-one-area h1,
+.head-one-area h1 > span {
+    font-size: clamp(38px, 5vw, 68px);
+    line-height: 1.05;
+}
+
+.hero-text-area-peragraph p {
+    font-size: clamp(15px, 1.3vw, 20px);
+    line-height: 1.7;
+}
+
+.hero-text-area-buttons {
+    width: 100%;
+    display: flex;
+    gap: 15px;
+}
+
+.explore-courses,
+.book-cunsultation {
+    min-height: 55px;
+    width: auto;
+    padding: 0 25px;
+}
+
+.four-pictures-perrent {
+    width: 100%;
+    max-width: 500px;
+}
+
+.hero-section-picture-area {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    aspect-ratio: 1.5 / 1;
+    margin-top: 0;
+    background-position: center;
+}
+
+/* =========================================
+   FOUR FEATURE CARDS
+========================================= */
+
+.four-cards {
+    width: 100%;
+}
+
+.four-cards-child {
+    width: min(90%, 1250px);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+    padding: 80px 0;
+}
+
+.same-four-cards {
+    width: 100%;
+    min-height: 250px;
+    padding: 30px;
+}
+
+.four-cards-strong-label-perent {
+    width: 100%;
+}
+
+.strongs {
+    font-size: 16px;
+}
+
+.same-four-cards-label {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   PROFESSIONAL TRAINING
+========================================= */
+
+.second-part-area {
+    width: min(90%, 1250px);
+    margin: 0 auto;
+}
+
+.second-part-head {
+    width: 100%;
+    height: auto;
+    padding: 100px 20px 60px;
+}
+
+.second-part-head > h2 {
+    font-size: clamp(28px, 4vw, 45px);
+    text-align: center;
+}
+
+.second-part-area-same-three-cards {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.second-part-area-three-cards {
+    width: 100%;
+    padding: 40px 30px;
+}
+
+/* =========================================
+   TRENDING COURSES
+========================================= */
+
+.Trending-Courses-main-head-area-main {
+    width: min(90%, 1250px);
+    height: auto;
+    padding: 70px 0 30px;
+}
+
+.Trending-Courses-cards-main {
+    width: min(90%, 1250px);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.Trending-Courses-cards {
+    width: 100%;
+    height: auto;
+    min-height: 420px;
+}
+
+.backgr-one,
+.backgr-two,
+.backgr-three {
+    width: 100%;
+    height: 230px;
+    background-position: center;
+    background-size: cover;
+}
+
+/* =========================================
+   MENTORSHIP
+========================================= */
+
+.third-part-header {
+    width: 100%;
+    padding: 80px 0;
+}
+
+.third-part-header-child {
+    width: min(90%, 1250px);
+    margin: 0 auto;
+    padding: clamp(40px, 6vw, 80px);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.third-part-header-text-area,
+.third-part-header-picture-area {
+    width: 100%;
+}
+
+.bacgr-imegg {
+    width: 100%;
+    aspect-ratio: 1 / .9;
+    background-position: center;
+}
+
+.third-part-header-picture-area-card {
+    left: auto;
+    right: -30px;
+    bottom: 60px;
+}
+
+/* =========================================
+   SUCCESS ENGINE
+========================================= */
+
+.head-four-area-child {
+    width: min(90%, 1250px);
+    margin: 0 auto;
+}
+
+.head-four-area-perent-five-cards-main {
+    width: 100%;
+}
+
+.head-four-area-perent-five-cards {
+    width: 100%;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.head-four-area-perent-text-area {
+    width: 100%;
+}
+
+/* =========================================
+   TESTIMONIALS
+========================================= */
+
+.head-five-section-first-child {
+    width: min(90%, 1250px);
+    margin: 0 auto;
+}
+
+.head-five-section-threee-cards-perent {
+    padding: 0;
+}
+
+.head-five-section-threee-cards {
+    width: 100%;
+    padding: 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.head-five-section-cards {
+    width: 100%;
+    padding: 30px;
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.last-header-main {
+    padding: 80px 5%;
+}
+
+.last-header-child-head-six-sctin {
+    width: min(100%, 1250px);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.last-header-child-head-six {
+    width: 100%;
+    left: 0;
+}
+
+.last-header-child-head-six > label {
+    font-size: clamp(32px, 4vw, 55px);
+}
+
+.last-header-main-buttons-sctin {
+    width: 100%;
+}
+
+.last-header-main-buttons-sctin .browse-courses,
+.last-header-main-buttons-sctin .contect-us {
+    width: auto;
+    min-height: 60px;
+    font-size: 18px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer-main {
+    width: 100%;
+}
+
+footer {
+    width: min(90%, 1250px);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    padding: 70px 0;
+}
+
+.first-colmn {
+    width: 100%;
+}
+
+#fotter-cntr-two-colmns {
+    width: 100%;
+}
+
+.fotr-input-area-main {
+    width: 100%;
+}
+
+.fotr-input-area-main label {
+    width: 100%;
+}
+
+.inputt-main {
+    width: 100%;
+}
+
+.footer-last-main {
+    width: 100%;
+    padding: 20px 5%;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* =========================================
+   TABLET
+   1024px
+========================================= */
+
+@media (max-width: 1024px) {
+
+    nav {
+        padding: 18px 30px;
+    }
+
+    .nav-second-child {
+        display: none;
+    }
+
+    .hero-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .hero-text-area {
+        max-width: 700px;
+        margin: 0 auto;
+        align-items: center;
+    }
+
+    .hero-text-area-buttons {
+        justify-content: center;
+    }
+
+    .four-pictures-perrent {
+        margin: 0 auto;
+    }
+
+    .hero-section-picture-area {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .four-cards-child {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .second-part-area-same-three-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .second-part-area-three-cards {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .Trending-Courses-cards-main {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+    }
+
+    .third-part-header-child {
+        grid-template-columns: 1fr;
+    }
+
+    .third-part-header-picture-area {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .head-five-section-threee-cards {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .last-header-child-head-six-sctin {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .last-header-child-head-six {
+        align-items: center;
+    }
+
+    footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================================
+   MOBILE
+   768px
+========================================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        padding: 15px 20px;
+    }
+
+    .nav-first-child img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .nav-first-child label {
+        font-size: 22px;
+    }
+
+    .button-1 {
+        display: none;
+    }
+
+    .button-two {
+        width: auto;
+        height: 42px;
+        padding: 0 15px;
+        font-size: 13px;
+    }
+
+    .hero-section {
+        width: 90%;
+        padding: 70px 0;
+    }
+
+    .hero-text-area-label {
+        width: auto;
+        max-width: 100%;
+        padding: 5px 15px;
+    }
+
+    .head-one-area h1,
+    .head-one-area h1 > span {
+        font-size: clamp(36px, 10vw, 52px);
+    }
+
+    .hero-text-area-peragraph p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .hero-text-area-peragraph br {
+        display: none;
+    }
+
+    .hero-text-area-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .explore-courses,
+    .book-cunsultation {
+        width: 100%;
+    }
+
+    .four-pictures-perrent {
+        width: 100%;
+    }
+
+    .four-pics {
+        display: flex;
+        justify-content: center;
+    }
+
+    .four-pics img {
+        position: relative;
+        left: auto !important;
+        width: 45px;
+    }
+
+    .hero-section-picture-area {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        border-radius: 30px;
+    }
+
+    .job-readings-perent {
+        left: 10px;
+        top: auto;
+        bottom: 20px;
+        width: 220px;
+    }
+
+    .four-cards-child {
+        width: 90%;
+        grid-template-columns: 1fr;
+        padding: 60px 0;
+    }
+
+    .same-four-cards {
+        min-height: 220px;
+        text-align: center;
+    }
+
+    .second-part-head {
+        padding: 70px 10px 40px;
+    }
+
+    .second-part-head > h2 {
+        font-size: 30px;
+    }
+
+    .second-part-area-three-cards {
+        padding: 35px 25px;
+    }
+
+    .Trending-Courses-main-head-area-main {
+        width: 90%;
+    }
+
+    .Trending-Courses-main h3 {
+        font-size: 30px;
+    }
+
+    .Trending-Courses-main-head-area {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .Trending-Courses-cards-main {
+        width: 90%;
+    }
+
+    .Trending-Courses-cards {
+        border-radius: 25px;
+    }
+
+    .Trending-Courses-cards-hidden,
+    .backgr-one,
+    .backgr-two,
+    .backgr-three {
+        border-radius: 25px 25px 0 0;
+    }
+
+    .third-part-header {
+        padding: 50px 0;
+    }
+
+    .third-part-header-child {
+        width: 90%;
+        padding: 35px 25px;
+        border-radius: 30px;
+    }
+
+    .Personalized-Career,
+    .Personalized-Career > span {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .Exclusive-Mentorship {
+        width: auto;
+        max-width: 100%;
+    }
+
+    .third-part-header-picture-area-card {
+        right: 10px;
+        bottom: 30px;
+        width: auto;
+        max-width: 200px;
+        padding: 20px;
+    }
+
+    .head-four-area {
+        padding: 50px 20px;
+    }
+
+    .same-sizes-heads {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .head-four-area-perent-five-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .head-four-area-perent-text-area {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .last-header-main {
+        padding: 60px 20px;
+    }
+
+    .last-header-child-head-six-sctin {
+        width: 100%;
+    }
+
+    .last-header-child-head-six > label {
+        width: 100%;
+        font-size: 35px;
+    }
+
+    .last-header-main-buttons-sctin {
+        flex-direction: column;
+    }
+
+    .last-header-main-buttons-sctin .browse-courses,
+    .last-header-main-buttons-sctin .contect-us {
+        width: 100%;
+    }
+
+    footer {
+        width: 90%;
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .first-colmn {
+        align-items: center;
+    }
+
+    #fotter-cntr-two-colmns {
+        align-items: center;
+    }
+
+    #fotter-cntr-two-colmns ul {
+        padding: 0;
+        align-items: center;
+    }
+
+    .fotr-input-area-main {
+        align-items: center;
+    }
+
+    .footer-last-main {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-last-area-second-child {
+        padding: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+   480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    nav {
+        padding: 12px 15px;
+    }
+
+    .nav-first-child img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .nav-first-child label {
+        font-size: 19px;
+    }
+
+    .button-two {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+
+    .hero-section {
+        width: 92%;
+        padding-top: 50px;
+    }
+
+    .head-one-area h1,
+    .head-one-area h1 > span {
+        font-size: 38px;
+    }
+
+    .hero-text-area-label > label {
+        font-size: 11px;
+    }
+
+    .hero-section-picture-area {
+        min-height: 300px;
+    }
+
+    .job-readings-perent {
+        transform: scale(.85);
+        transform-origin: left bottom;
+    }
+
+    .four-pics img {
+        width: 38px;
+    }
+
+    .four-pictures-perrent {
+        gap: 20px;
+    }
+
+    .second-part-head > h2 {
+        font-size: 26px;
+    }
+
+    .second-part-label > label {
+        font-size: 20px;
+    }
+
+    .Trending-Courses-main h3 {
+        font-size: 26px;
+    }
+
+    .Trending-Courses-cards {
+        min-height: 400px;
+    }
+
+    .backgr-one,
+    .backgr-two,
+    .backgr-three {
+        height: 200px;
+    }
+
+    .third-part-header-child {
+        padding: 30px 20px;
+    }
+
+    .Personalized-Career,
+    .Personalized-Career > span {
+        font-size: 26px;
+    }
+
+    .third-part-header-text-peragrph {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .third-part-header-li {
+        font-size: 14px;
+    }
+
+    .head-four-area-perent-five-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .head-four-area-perent-text-area {
+        grid-template-columns: 1fr;
+    }
+
+    .head-five-section-cards {
+        padding: 25px 20px;
+    }
+
+    .last-header-child-head-six > label {
+        font-size: 30px;
+    }
+
+    .first-colmn-pera-area p {
+        font-size: 14px;
+    }
+
+    .inputt-main {
+        width: 100%;
+    }
+}
